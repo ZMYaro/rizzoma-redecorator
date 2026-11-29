@@ -1,16 +1,10 @@
 {
-	"manifest_version": 2,
+	"manifest_version": 3,
 	"name": "Rizzoma Redecorator",
-	"version": "2.7.3",
+	"version": "3.0",
 	"description": "Replaces the Rizzoma view mode toolbars with a dark-on-light varient.",
 	"icons": {
 	},
-	
-	"permissions": [
-		"cookies",
-		"*://rizzoma.com/topic/*",
-		"*://pre.rizzoma.com/topic/*"
-	],
 	
 	"content_scripts": [{
 		"matches": [
@@ -18,10 +12,5 @@
 			"*://pre.rizzoma.com/topic/*"
 		],
 		"css": ["toolbars.css"]
-	}],
-	
-	"background": {
-		"scripts": ["setcookie.js"],
-		"persistent": false
-	}
+	}]
 }
